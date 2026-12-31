@@ -31,6 +31,10 @@ end
 limiter.remove(player)
 ```
 
+## Credits
+
+Wenn du dieses System in deinem Spiel oder Projekt verwendest, erwähne bitte **emilwernerpfeifer** in den Credits / About / Beschreibung.
+
 ## License
 
 MIT
