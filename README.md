@@ -1,6 +1,6 @@
 # roblox-ratelimit
 
-Pure token-bucket rate limiter for Roblox (Luau).
+**v1.0.0** — Pure token-bucket rate limiter for Roblox (Luau).
 
 Lightweight, clock-injected, and per-caller. Perfect for protecting remotes, chat, or any player-triggered action.
 
